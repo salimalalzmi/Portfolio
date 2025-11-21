@@ -1,0 +1,203 @@
+/* Global styles */
+body {
+    background-color: #f0f4f8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Main content container */
+.container {
+    width: 800px;
+    max-width: 95%;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 20px 25px 30px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Simple top nav using anchor tags */
+.top-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.top-nav a {
+    text-decoration: none;
+    font-size: 0.95em;
+    color: #005a9c;
+    padding: 6px 10px;
+    border-radius: 16px;
+    border: 1px solid #e0e7ff;
+}
+
+.top-nav a:hover {
+    background-color: #e0f0ff;
+}
+
+/* Headings */
+h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #005a9c;
+    border-bottom: 2px solid #f0f4f8;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+/* Header section */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* Small helper text */
+.small-note {
+    font-size: 0.9em;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #f0f4f8;
+    font-size: 0.9em;
+    color: #777;
+}
+
+footer a {
+    color: #005a9c;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* --- Table Styles --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border-bottom: 1px solid #f0f4f8;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #f0f4f8;
+    color: #005a9c;
+    font-weight: bold;
+}
+
+tbody tr:hover {
+    background-color: #f8f8f8;
+}
+
+/* --- Flexbox Layout (Features) --- */
+.features {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    background-color: #f8f8f8;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    flex-basis: 32%;
+    text-align: center;
+}
+
+.feature-item h3 {
+    font-size: 1.1em;
+    color: #005a9c;
+}
+
+.feature-item p {
+    font-size: 0.95em;
+}
+
+/* --- Form Styles --- */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 1.0em;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.submit-button {
+    background-color: #005a9c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #004a80;
+}
+
+/* Make it look okay on phones */
+@media (max-width: 600px) {
+    .features {
+        flex-direction: column;
+    }
+
+    .feature-item {
+        flex-basis: 100%;
+    }
+}

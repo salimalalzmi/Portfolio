@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salim Alazmi- Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Simple navigation using anchor tags -->
+        <nav class="top-nav">
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#projects">Projects</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+            <!-- Link to another page -->
+            <a href="about.html" target="_blank">More About Me</a>
+        </nav>
+
+        <header>
+            <img src="images/profile.jpeg" alt="Salim Alazmi">
+            <h1>Salim Alazmi</h1>
+            <h2>Second-Year Engineering Student</h2>
+        </header>
+
+        <main>
+            <!-- About Me -->
+            <section class="about-me" id="about">
+                <h2>About Me</h2>
+                <p>
+                    Hello! I am a student at Texas Tech University studying Computer Science. 
+                    I am passionate about building new things and solving problems. 
+                    I enjoy working on hands-on projects and learning how engineering 
+                    can improve everyday life.
+                </p>
+            </section>
+
+            <!-- Interests -->
+            <section class="interests" id="interests">
+                <h2>My Interests</h2>
+                <ul>
+                    <li>Coding &amp; Software</li>
+                    <li>Surfing Internet</li>
+                    <li>Listening Songs</li>
+                  
+                </ul>
+
+                <!-- Jump link example -->
+                <p class="small-note">
+                    Want to see what I’ve built? 
+                    <a href="#projects">Jump to my projects</a>.
+                </p>
+            </section>
+
+            <!-- Projects Table -->
+            <section class="projects" id="projects">
+                <h2>My Projects</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project Name</th>
+                            <th>Description</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ENGR 1340 Design Project</td>
+                            <td>Applied the engineering design process to solve a real-world problem.</td>
+                            <td>Fall 2025</td>
+                        </tr>
+                        <tr>
+                            <td>Personal Portfolio</td>
+                            <td>This website, built with HTML &amp; CSS and hosted on GitHub Pages.</td>
+                            <td>Fall 2025</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Key Features (Flexbox) -->
+            <section class="key-features" id="features">
+                <h2>Key Features</h2>
+                <div class="features">
+                    <div class="feature-item">
+                        <h3>Feature 1</h3>
+                        <p>This feature focuses on solving a specific user problem in a simple way.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Feature 2</h3>
+                        <p>This feature is fast, reliable, and designed to handle real-world use cases.</p>
+                   
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Form -->
+            <section class="contact" id="contact">
+                <h2>Contact Me</h2>
+                <p>Have a question or want to work together?</p>
+
+                <!-- Email -->
+                <form action="mailto:salalazm@ttu.edu" method="POST" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Salim Alazmi</p>
+            <p>
+                Visit my 
+                <a href="https://github.com/salimalalzmi" target="_blank">GitHub</a> 
+                
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
